@@ -4,7 +4,10 @@
     <selectionStates>
       <SelectionState runConfigName="app">
         <option name="selectionMode" value="DROPDOWN" />
+<<<<<<< HEAD
         <DialogSelection />
+=======
+>>>>>>> bbad94ae864036832b2b1d7887a165b08f0ccce2
       </SelectionState>
     </selectionStates>
   </component>
